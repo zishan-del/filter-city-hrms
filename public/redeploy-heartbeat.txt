@@ -1,0 +1,4 @@
+FILTER CITY HRMS redeploy heartbeat
+2026-11-14
+Purpose: refresh expired Vercel preview deployment for the existing Android v1.0.1 launch URL.
+No HRMS logic or database changes.
